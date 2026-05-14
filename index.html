@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+
+<head>
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+
+<head>
+
+
+    <meta charset="UTF-8">
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>Gerenciador de Tarefas</title>
+
+
+    <link rel="stylesheet" href="css.css">
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+
+
+</head>
+
+
+<body>
+
+
+    <div class="CaixaPrincipal">
+
+
+        <h1>Gerenciador de Tarefas</h1>
+
+
+        <form id="formTarefa">
+
+
+            <div class="EspaçoTitulo">
+
+
+                <label for="titulo">
+                    Título
+                </label>
+
+
+                <input type="text" id="titulo" class="formatar">
+
+
+                <span class="erro"></span>
+
+
+            </div>
+
+
+            <div class="campo">
+
+
+                <label for="descricao">
+                    Descrição
+                </label>
+
+
+                <textarea id="descricao" class="formatar"></textarea>
+
+
+            </div>
+
+
+            <div class="campo">
+
+
+                <label for="prioridade">
+                    Prioridade
+                </label>
+
+
+                <select id="prioridade" class="formatar">
+
+
+                    <option value="Baixa">
+                        Baixa
+                    </option>
+
+
+                    <option value="Média">
+                        Média
+                    </option>
+
+
+                    <option value="Alta">
+                        Alta
+                    </option>
+
+
+                </select>
+
+
+            </div>
+
+
+            <div class="campo">
+
+
+                <label for="dataLimite">
+                    Data limite
+                </label>
+
+
+                <input type="date" id="dataLimite" class="formatar">
+
+
+            </div>
+
+
+            <div class="campo">
+
+
+                <label for="status">
+                    Status
+                </label>
+
+
+                <select id="status" class="formatar">
+
+
+                    <option value="Pendente">
+                        Pendente
+                    </option>
+
+
+                    <option value="Concluída">
+                        Concluída
+                    </option>
+
+
+                </select>
+
+
+            </div>
+
+
+            <div id="areaObservacao"></div>
+
+
+            <div class="botoes">
+
+
+                <button type="button" id="btnObservacao">
+                    + Observação
+                </button>
+
+
+                <button type="submit">
+                    Concluir
+                </button>
+
+
+            </div>
+
+
+        </form>
+
+
+        <div id="areaTabela"></div>
+
+
+    </div>
+
+
+
+
+</body>
+
+
+</html>
+
+

@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: Arial;
+    background-color: lightgray;
+    padding: 30px;
+}
+
+
+.CaixaPrincipal{
+    width: 800px;
+    background-color: white;
+    margin: auto;
+    padding: 20px;
+}
+
+
+.EspaçoTitulo{
+    margin-bottom: 15px;
+}
+
+
+label{
+    display: block;
+    margin-bottom: 5px;
+}
+
+
+.formatar{
+    width: 100%;
+    padding: 10px;
+}
+
+
+textarea{
+    height: 80px;
+}
+
+
+.botoes{
+    margin-top: 10px;
+}
+
+
+button{
+    padding: 10px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+
+.erro{
+    color: red;
+}
+
